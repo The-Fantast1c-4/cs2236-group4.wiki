@@ -216,6 +216,8 @@ System setting
 
 
 
+# Use Case Diagram
+![CaseDiagram](https://user-images.githubusercontent.com/77375149/108643366-9084ae00-7467-11eb-859c-17bbe1b03852.png)
 
                                                                                                                                                                            
 
